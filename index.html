@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gulzara Studio — For Moments That Deserve More | Luxury Botanical Gifting</title>
+  <meta name="description" content="Gulzara Studio curates design-led luxury gift boxes, corporate keepsakes, and wedding trousseaus crafted with natural botanicals, solid brass, and timeless Indian artistry." />
+  <link rel="icon" type="image/jpeg" href="./assets/gulzara-logo-monogram.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <div class="announcement-text">
+        <span class="announcement-dot" aria-hidden="true"></span>
+        <span>Complimentary Pan-India Delivery on Signature Boxes</span>
+        <span class="hide-sm">• Bespoke Corporate &amp; Wedding Curation Worldwide</span>
+      </div>
+      <div class="currency-wrap">
+        <label for="currencySelect">Currency</label>
+        <select id="currencySelect" class="currency-select" aria-label="Select currency">
+          <option value="INR" selected>INR (₹)</option>
+          <option value="USD">USD ($)</option>
+          <option value="GBP">GBP (£)</option>
+          <option value="EUR">EUR (€)</option>
+          <option value="AED">AED (د.إ)</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <div style="display:flex; align-items:center; gap:14px;">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+        <ul class="nav-links" aria-label="Primary navigation">
+          <li><a href="#collections">Signature Boxes</a></li>
+          <li><a href="#bespoke">Bespoke Craft</a></li>
+          <li><a href="#concierge">Corporate &amp; Weddings</a></li>
+        </ul>
+      </div>
+
+      <a href="#top" class="brand-lockup" aria-label="Gulzara Studio Home">
+        <img src="./assets/gulzara-logo-monogram.jpg" alt="Gulzara Studio Monogram" class="brand-emblem" />
+        <div class="brand-wordmark">
+          <span class="brand-name">GULZARA</span>
+          <span class="brand-sub">STUDIO</span>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <ul class="nav-right-links">
+          <li><a href="#story" class="nav-right-link">Our Story</a></li>
+          <li><a href="#inquiry" class="nav-right-link">Inquire</a></li>
+        </ul>
+        <button class="icon-btn" id="openBagBtn" aria-label="Open gift bag">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 01-8 0"></path>
+          </svg>
+          <span>Bag</span>
+          <span class="bag-count" id="bagCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" aria-hidden="true">
+    <div class="mobile-nav-panel">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <span class="brand-name">GULZARA STUDIO</span>
+        <button class="close-btn" id="closeMobileNav" aria-label="Close navigation">&times;</button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="#collections" class="mobile-nav-link">Signature Boxes</a></li>
+        <li><a href="#bespoke" class="mobile-nav-link">Bespoke Craft</a></li>
+        <li><a href="#concierge" class="mobile-nav-link">Corporate &amp; Weddings</a></li>
+        <li><a href="#story" class="mobile-nav-link">Our Story</a></li>
+        <li><a href="#inquiry" class="mobile-nav-link">Request Proposal</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Botanical Luxury Gifting • Crafted in India</span>
+          <h1 class="hero-title">
+            Curated keepsakes for <em>moments</em> that deserve more.
+          </h1>
+          <p class="hero-tagline-pill">“For moments that deserve more.”</p>
+          <p class="hero-desc">
+            Gulzara Studio pairs heirloom Indian craftsmanship with calm, modern restraint—designing tactile gift boxes with hand-thrown stoneware, Kannauj botanicals, brushed brass, and small-batch delicacies.
+          </p>
+          <div class="hero-ctas">
+            <a href="#collections" class="btn btn-primary">Explore Signature Boxes</a>
+            <a href="#inquiry" class="btn btn-outline">Request Bespoke Proposal</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong>100% Tactile</strong>
+              <span>Brass, linen &amp; natural botanicals</span>
+            </div>
+            <div class="metric-item">
+              <strong>15+ Boxes</strong>
+              <span>Minimum for custom corporate branding</span>
+            </div>
+            <div class="metric-item">
+              <strong>Pan-India</strong>
+              <span>&amp; insured worldwide concierge</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-crest-badge" title="Gulzara Studio Official Crest">
+            <img src="./assets/gulzara-logo-full.jpg" alt="Gulzara Studio Crest Logo" />
+          </div>
+          <div class="hero-frame">
+            <div class="hero-image-wrap">
+              <img src="./assets/prod-gulab-candle.jpg" alt="Gulzara Studio olive-green and gold luxury botanical keepsake gift box" />
+            </div>
+          </div>
+          <div class="hero-floating-card">
+            <small>Atelier Highlight</small>
+            <strong>The Sovereign &amp; Heritage Edits</strong>
+            <span>Wax-sealed cotton calligraphy included in every box</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Occasion Pillars -->
+    <section class="pillars-section" aria-label="Gifting occasions">
+      <div class="container">
+        <div class="pillars-grid">
+          <button class="pillar-card" data-filter-target="signature">
+            <span class="pillar-num">01 / Milestones</span>
+            <h2 class="pillar-title">Personal Celebrations</h2>
+            <p class="pillar-desc">Thoughtful ensembles for birthdays, anniversaries, housewarmings, and quiet expressions of gratitude.</p>
+            <span class="pillar-link">View Editions →</span>
+          </button>
+          <button class="pillar-card" data-filter-target="corporate">
+            <span class="pillar-num">02 / Leadership</span>
+            <h2 class="pillar-title">Corporate Gifting</h2>
+            <p class="pillar-desc">Relationship-first hampers for client appreciation, onboarding suites, and executive milestones.</p>
+            <span class="pillar-link">Explore Corporate →</span>
+          </button>
+          <button class="pillar-card" data-filter-target="wedding">
+            <span class="pillar-num">03 / Trousseau</span>
+            <h2 class="pillar-title">Weddings &amp; Mehfils</h2>
+            <p class="pillar-desc">Velvet-lined chests, room welcome hampers, and bridesmaid keepsakes tailored to your palette.</p>
+            <span class="pillar-link">Browse Trousseau →</span>
+          </button>
+          <button class="pillar-card" data-filter-target="festive">
+            <span class="pillar-num">04 / Seasonal</span>
+            <h2 class="pillar-title">Festive Reserves</h2>
+            <p class="pillar-desc">Heirloom brass diyas, artisanal sweets, and saffron-infused treats crafted for Diwali &amp; festivities.</p>
+            <span class="pillar-link">Shop Festive →</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Editions Catalog -->
+    <section class="catalog-section" id="collections">
+      <div class="container">
+        <div class="catalog-header">
+          <div>
+            <span class="eyebrow">Curated Collection</span>
+            <h2 class="section-heading">Signature <em>Gift Editions</em></h2>
+          </div>
+          <p class="section-lead">
+            Every Gulzara Studio box arrives wrapped in raw linen or embossed rigid board, tied with satin ribbon, and accompanied by a hand-stamped wax-seal note.
+          </p>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="filter-tabs" role="tablist" aria-label="Filter gift editions by category">
+            <button class="filter-tab active" data-category="all">All Editions</button>
+            <button class="filter-tab" data-category="signature">Tea &amp; Coffee</button>
+            <button class="filter-tab" data-category="home">Home &amp; Fragrance</button>
+            <button class="filter-tab" data-category="corporate">Corporate</button>
+            <button class="filter-tab" data-category="wedding">Wedding</button>
+            <button class="filter-tab" data-category="festive">Festive</button>
+          </div>
+
+          <div class="catalog-filters-right">
+            <input
+              type="search"
+              id="catalogSearch"
+              class="control-search"
+              placeholder="Search brass, tea, rose..."
+              aria-label="Search gift editions"
+            />
+            <select id="priceFilter" class="control-select" aria-label="Filter by price range">
+              <option value="all">All Price Tiers</option>
+              <option value="under5000">Under ₹5,000</option>
+              <option value="5000to9000">₹5,000 – ₹9,000</option>
+              <option value="above9000">₹9,000 &amp; Above</option>
+            </select>
+            <select id="sortFilter" class="control-select" aria-label="Sort gift editions">
+              <option value="curated">Curated Order</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Bespoke Craftsmanship 3-Step Experience -->
+    <section class="craft-section" id="bespoke">
+      <div class="container craft-grid">
+        <div class="craft-photo-card">
+          <img src="./assets/bespoke-craft.jpg" alt="Artisan hands tying deep forest-green satin ribbon with golden wax seal on a Gulzara Studio gift box" />
+          <div class="craft-caption">
+            <p>“The unboxing is the first chapter of the memory.”</p>
+            <span>Jaipur &amp; Mumbai Atelier</span>
+          </div>
+        </div>
+
+        <div>
+          <span class="eyebrow">The Gulzara Ritual</span>
+          <h2 class="section-heading">Bespoke <em>Craftsmanship</em> in Three Quiet Details</h2>
+          <p class="section-lead" style="margin-top:12px;">
+            Beyond what sits inside, we obsess over tactile permanence—boxes designed to stay on a dressing table or study shelf long after the celebration ends.
+          </p>
+
+          <div class="craft-steps" id="craftSteps">
+            <button class="craft-step active" data-step="0">
+              <div class="craft-step-head">
+                <div class="craft-step-title">
+                  <span class="craft-step-num">01</span>
+                  <span>Heirloom Keepsake Vessels</span>
+                </div>
+                <span>▾</span>
+              </div>
+              <div class="craft-step-body">
+                Choose between raw linen-wrapped magnetic rigid boxes, velvet-lined walnut trunks, or scalloped gold-foiled chests built to be repurposed for jewellery, letters, or keepsakes.
+                <div class="craft-tags">
+                  <span class="craft-tag">Forest Linen</span>
+                  <span class="craft-tag">Antique Brass Clasp</span>
+                  <span class="craft-tag">Ivory Velvet</span>
+                </div>
+              </div>
+            </button>
+
+            <button class="craft-step" data-step="1">
+              <div class="craft-step-head">
+                <div class="craft-step-title">
+                  <span class="craft-step-num">02</span>
+                  <span>Wax Seals, Monograms &amp; Calligraphy</span>
+                </div>
+                <span>▾</span>
+              </div>
+              <div class="craft-step-body" hidden>
+                Every hamper includes deckle-edge cotton stationery sealed in burnished gold wax. Corporate and wedding orders can feature custom crests, blind debossing, or tailored satin ribbon palettes.
+                <div class="craft-tags">
+                  <span class="craft-tag">Custom Brass Die</span>
+                  <span class="craft-tag">Gold Foil Sleeve</span>
+                  <span class="craft-tag">Handwritten Notes</span>
+                </div>
+              </div>
+            </button>
+
+            <button class="craft-step" data-step="2">
+              <div class="craft-step-head">
+                <div class="craft-step-title">
+                  <span class="craft-step-num">03</span>
+                  <span>Multi-Address White-Glove Delivery</span>
+                </div>
+                <span>▾</span>
+              </div>
+              <div class="craft-step-body" hidden>
+                Whether dispatching 25 executive boxes across 14 cities or delivering 300 welcome trunks to a destination wedding resort, our concierge manages kitting, tracking, and climate-safe transit.
+                <div class="craft-tags">
+                  <span class="craft-tag">Pan-India Express</span>
+                  <span class="craft-tag">Global Air Freight</span>
+                  <span class="craft-tag">Concierge Tracking</span>
+                </div>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Corporate & Wedding Concierge Dark Band -->
+    <section class="concierge-band" id="concierge">
+      <div class="container">
+        <div style="position:relative; z-index:2; max-width:680px;">
+          <span class="eyebrow" style="color:var(--gold-light);">Tailored Programmes</span>
+          <h2 class="section-heading" style="color:var(--bg-ivory); margin-top:10px;">
+            Corporate &amp; Wedding <em>Concierge</em>
+          </h2>
+          <p class="section-lead" style="color:rgba(250,247,240,0.8); margin-top:12px;">
+            Dedicated curation partners for organisations and families seeking unforgettable large-format gifting with zero logistical friction.
+          </p>
+        </div>
+
+        <div class="concierge-grid">
+          <div class="concierge-panel">
+            <span class="eyebrow" style="color:var(--gold-light);">For Organisations</span>
+            <h3>Corporate &amp; Leadership Gifting</h3>
+            <p>
+              Thoughtful onboarding kits, board-level milestones, client appreciation suites, and festive corporate programmes tailored to your brand identity.
+            </p>
+            <ul class="concierge-list">
+              <li>Low minimum order quantity starting at 15 bespoke boxes</li>
+              <li>Subtle crest embossing, custom belly-bands &amp; brand storytelling cards</li>
+              <li>Single-spreadsheet multi-address dispatch across India &amp; abroad</li>
+              <li>Dedicated sample box preview before full production</li>
+            </ul>
+            <div style="margin-top:auto; padding-top:8px;">
+              <button class="btn btn-gold" data-prefill-occasion="Corporate Gifting">Plan Corporate Programme</button>
+            </div>
+          </div>
+
+          <div class="concierge-panel">
+            <span class="eyebrow" style="color:var(--gold-light);">For Celebrations</span>
+            <h3>Weddings &amp; Trousseau Curation</h3>
+            <p>
+              From intimate bridesmaid proposals and room welcome hampers to heirloom mithai trunks sealed with your family monogram.
+            </p>
+            <ul class="concierge-list">
+              <li>Bespoke colour palettes harmonized with your wedding stationery</li>
+              <li>Custom botanical scents, artisanal mithai, &amp; regional textiles</li>
+              <li>On-site venue delivery &amp; room-drop coordination with hospitality teams</li>
+              <li>Personalised guest name tags &amp; itinerary scrolls</li>
+            </ul>
+            <div style="margin-top:auto; padding-top:8px;">
+              <button class="btn btn-outline-light" data-prefill-occasion="Wedding & Trousseau">Curate Wedding Trousseau</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="sector-strip">
+          <span class="sector-label">Preferred Across</span>
+          <div class="sector-items">
+            <span>Luxury Hospitality</span>
+            <span>Boutique Real Estate</span>
+            <span>Private Wealth &amp; Advisory</span>
+            <span>Destination Weddings</span>
+            <span>Design &amp; Architecture</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Story / Brand Philosophy -->
+    <section class="story-section" id="story">
+      <div class="container story-grid">
+        <div class="story-crest-card">
+          <img src="./assets/gulzara-logo-full.jpg" alt="Gulzara Studio Official Crest — For moments that deserve more" />
+          <p class="story-crest-note">
+            Inspired by the word <em>Gulzar</em> — a flourishing garden of warmth, craft, and generosity.
+          </p>
+        </div>
+
+        <div>
+          <span class="eyebrow">Our Philosophy</span>
+          <h2 class="section-heading" style="margin-top:10px;">
+            Restraint over excess. <em>Meaning</em> over novelty.
+          </h2>
+          <p class="section-lead" style="margin-top:14px;">
+            Founded with a singular belief—that a gift should feel considered from the moment your hands touch the ribbon—Gulzara Studio bridges heritage Indian craft with serene, contemporary design.
+          </p>
+          <p style="margin-top:12px; color:var(--ink-soft); font-size:0.95rem;">
+            We partner directly with small-batch tea gardens in Darjeeling, distillers in Kannauj, ceramicists in Jaipur, and brass artisans in Moradabad so every object inside a Gulzara box carries provenance and purpose.
+          </p>
+
+          <div class="story-values">
+            <div class="value-box">
+              <h4>Provenance First</h4>
+              <p>Single-origin harvests, pure essential oils, and lead-free solid brass sourced from master workshops.</p>
+            </div>
+            <div class="value-box">
+              <h4>Plastic-Free Presentation</h4>
+              <p>FSC-certified rigid boards, raw linen wraps, cotton paper, and honeycomb cushioning built to keep.</p>
+            </div>
+            <div class="value-box">
+              <h4>Bespoke Storytelling</h4>
+              <p>Custom wax seals, botanical inserts, and typography tailored to the person receiving the box.</p>
+            </div>
+            <div class="value-box">
+              <h4>Concierge Precision</h4>
+              <p>From 1 milestone gift to 1,000 festive trunks, handled with real-time updates and care.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Client Reflections -->
+    <section class="testimonials-section" aria-label="Client testimonials">
+      <div class="container">
+        <div style="text-align:center; max-width:620px; margin:0 auto;">
+          <span class="eyebrow">Client Reflections</span>
+          <h2 class="section-heading" style="margin-top:10px;">Words from <em>Memorable</em> Moments</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="quote-card">
+            <div class="quote-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              “Every senior partner called to ask about the stoneware mug and saffron honey. The forest-green linen box still sits on my own desk.”
+            </blockquote>
+            <div class="quote-author">
+              <strong>Ananya Singhania</strong>
+              <span>Managing Partner, Private Advisory • Mumbai</span>
+            </div>
+          </article>
+
+          <article class="quote-card">
+            <div class="quote-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              “Gulzara Studio handled 180 welcome hampers for our Udaipur wedding with our monogrammed wax seal—zero stress and breathtaking detail.”
+            </blockquote>
+            <div class="quote-author">
+              <strong>Kabir &amp; Meera Malhotra</strong>
+              <span>Destination Wedding • Udaipur</span>
+            </div>
+          </article>
+
+          <article class="quote-card">
+            <div class="quote-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              “Finally a luxury gifting house in India that understands quiet elegance—no loud branding, just tactile materials and exquisite scents.”
+            </blockquote>
+            <div class="quote-author">
+              <strong>Rohan Deshmukh</strong>
+              <span>Director of Brand Experience • Bengaluru</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Bespoke Proposal Inquiry -->
+    <section class="inquiry-section" id="inquiry">
+      <div class="container inquiry-grid">
+        <div>
+          <span class="eyebrow">Studio Concierge</span>
+          <h2 class="section-heading" style="margin-top:10px;">
+            Begin a <em>Bespoke</em> Gifting Conversation
+          </h2>
+          <p class="section-lead" style="margin-top:12px;">
+            Share your occasion, timeline, and approximate box count. Our gifting specialists respond within four business hours with a curated moodboard and sample options.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <small>Concierge Desk</small>
+              <strong>concierge@gulzarastudio.com</strong>
+              <p>Monday – Saturday, 10:00 AM – 7:00 PM IST</p>
+            </div>
+            <div class="contact-card">
+              <small>Direct Line &amp; WhatsApp Atelier</small>
+              <strong>+91 98200 41720</strong>
+              <p>For urgent corporate dispatches &amp; worldwide quotes</p>
+            </div>
+            <div class="contact-card">
+              <small>Design Atelier</small>
+              <strong>Jaipur • Mumbai • New Delhi Delivery Hub</strong>
+              <p>Private studio tastings &amp; packaging previews by appointment</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="inquiry-form-card">
+          <form id="inquiryForm">
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="inqName">Full Name *</label>
+                <input type="text" id="inqName" required placeholder="e.g. Aarav Kapoor" />
+              </div>
+              <div class="form-field">
+                <label for="inqCompany">Company / Family Name</label>
+                <input type="text" id="inqCompany" placeholder="Optional" />
+              </div>
+              <div class="form-field">
+                <label for="inqEmail">Email Address *</label>
+                <input type="email" id="inqEmail" required placeholder="you@company.com" />
+              </div>
+              <div class="form-field">
+                <label for="inqPhone">Phone / WhatsApp *</label>
+                <input type="tel" id="inqPhone" required placeholder="+91 98XXX XXXXX" />
+              </div>
+              <div class="form-field">
+                <label for="inqOccasion">Occasion *</label>
+                <select id="inqOccasion" required>
+                  <option value="Personal Milestone">Personal Milestone</option>
+                  <option value="Corporate Gifting">Corporate Gifting</option>
+                  <option value="Wedding & Trousseau">Wedding &amp; Trousseau</option>
+                  <option value="Festive Edition">Festive Edition</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="inqQty">Estimated Quantity</label>
+                <select id="inqQty">
+                  <option value="1 – 10 Boxes">1 – 10 Boxes</option>
+                  <option value="15 – 50 Boxes">15 – 50 Boxes</option>
+                  <option value="50 – 200 Boxes">50 – 200 Boxes</option>
+                  <option value="200+ Boxes">200+ Boxes</option>
+                </select>
+              </div>
+              <div class="form-field full">
+                <label for="inqNotes">Curation Preferences &amp; Target Delivery Date</label>
+                <textarea id="inqNotes" rows="4" placeholder="Tell us about your preferred editions, custom branding/monogramming, or delivery cities..."></textarea>
+              </div>
+              <div class="form-field full">
+                <button type="submit" class="btn btn-primary" style="width:100%;">Submit Proposal Request</button>
+              </div>
+            </div>
+          </form>
+
+          <div class="form-success" id="inquirySuccess">
+            <h3>Thank You — Request Received</h3>
+            <p id="inquirySummaryText" style="color:var(--ink-soft); font-size:0.92rem; margin-bottom:18px;"></p>
+            <button class="btn btn-outline" id="resetInquiryBtn">Send Another Inquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-top">
+            <img src="./assets/gulzara-logo-monogram.jpg" alt="Gulzara Studio Monogram" class="footer-emblem" />
+            <div>
+              <h4>GULZARA STUDIO</h4>
+              <small style="color:var(--gold-light); letter-spacing:0.16em; text-transform:uppercase; font-size:0.65rem;">For moments that deserve more</small>
+            </div>
+          </div>
+          <p>
+            An Indian luxury gifting house crafting botanical keepsake boxes, corporate suites, and heirloom wedding trousseaus with quiet elegance.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Collections</h5>
+          <ul class="footer-links">
+            <li><a href="#collections" data-footer-cat="all">All Signature Boxes</a></li>
+            <li><a href="#collections" data-footer-cat="signature">Tea &amp; Coffee Reserves</a></li>
+            <li><a href="#collections" data-footer-cat="home">Home &amp; Fragrance</a></li>
+            <li><a href="#collections" data-footer-cat="corporate">Corporate Editions</a></li>
+            <li><a href="#collections" data-footer-cat="wedding">Wedding Trousseau</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Atelier</h5>
+          <ul class="footer-links">
+            <li><a href="#bespoke">Bespoke Craftsmanship</a></li>
+            <li><a href="#concierge">Corporate Concierge</a></li>
+            <li><a href="#story">Our Philosophy</a></li>
+            <li><a href="#inquiry">Request a Proposal</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Private Dispatch</h5>
+          <p style="font-size:0.84rem; color:rgba(250,247,240,0.75);">
+            Receive early previews of seasonal festive trunks and limited-run botanical editions.
+          </p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsletterEmail" required placeholder="Your email address" aria-label="Newsletter email" />
+            <button type="submit" class="btn btn-gold" style="padding:10px 16px;">Join</button>
+          </form>
+          <p class="newsletter-msg" id="newsletterMsg"></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="currentYear"></span> Gulzara Studio. All rights reserved.</span>
+        <span>Handcrafted Luxury Gifting • Pan-India &amp; Worldwide Dispatch</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Backdrop -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- Slide-Over Gift Bag Drawer -->
+  <aside class="bag-drawer" id="bagDrawer" aria-label="Your Gift Bag" aria-hidden="true">
+    <div class="drawer-head">
+      <h3>Your Gift Bag</h3>
+      <button class="close-btn" id="closeBagBtn" aria-label="Close gift bag">&times;</button>
+    </div>
+    <div class="drawer-body" id="bagItemsContainer">
+      <!-- Populated dynamically -->
+    </div>
+    <div class="drawer-foot">
+      <div>
+        <label for="giftNoteInput" style="display:block; font-size:0.7rem; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; color:var(--forest); margin-bottom:6px;">
+          Complimentary Calligraphy Note (Optional)
+        </label>
+        <textarea id="giftNoteInput" class="gift-note-input" rows="2" placeholder="Write the message to be sealed in gold wax..."></textarea>
+      </div>
+      <div class="subtotal-row">
+        <span>Estimated Subtotal</span>
+        <strong id="bagSubtotal">₹0</strong>
+      </div>
+      <button class="btn btn-primary" id="checkoutBagBtn" style="width:100%;">Request Concierge Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal" id="quickViewModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle">
+    <div class="modal-card">
+      <button class="close-btn modal-close" id="closeQvBtn" aria-label="Close product preview">&times;</button>
+      <div class="qv-grid">
+        <div class="qv-media">
+          <img id="qvImg" src="" alt="" />
+        </div>
+        <div class="qv-body">
+          <span class="eyebrow" id="qvCategory"></span>
+          <h3 class="qv-title" id="qvTitle"></h3>
+          <div class="qv-price" id="qvPrice"></div>
+          <p id="qvDesc" style="font-size:0.9rem; color:var(--ink-soft);"></p>
+          <div>
+            <strong style="display:block; font-size:0.72rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--forest); margin-bottom:6px;">What's Inside the Box</strong>
+            <ul class="qv-contents" id="qvContents"></ul>
+          </div>
+          <div>
+            <strong style="display:block; font-size:0.72rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--forest); margin-bottom:6px;">Complimentary Satin Ribbon</strong>
+            <div class="ribbon-options" id="ribbonOptions">
+              <button type="button" class="ribbon-pill active" data-ribbon="Forest Satin">Forest Satin</button>
+              <button type="button" class="ribbon-pill" data-ribbon="Antique Gold">Antique Gold</button>
+              <button type="button" class="ribbon-pill" data-ribbon="Ivory Raw Silk">Ivory Raw Silk</button>
+            </div>
+          </div>
+          <div style="display:flex; gap:10px; margin-top:auto; padding-top:8px;">
+            <button class="btn btn-primary" id="qvAddBtn" style="flex:1;">Add to Gift Bag</button>
+            <button class="btn btn-outline" id="qvBulkBtn">Bulk Quote</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
